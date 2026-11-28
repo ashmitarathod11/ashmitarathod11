@@ -1,171 +1,204 @@
-# 👋 Hi, I'm Ashmita Rathod
+# ✨ Hey, I'm Ashmita Rathod!
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,40:6A0DAD,100:00C9A7&height=220&section=header&text=ASHMITA%20RAJPUT&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=Computer%20Science%20%7C%20Software%20Development%20%7C%20AI&descSize=16&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,30:4B0082,65:8A2BE2,100:00E5FF&height=240&section=header&text=ASHMITA%20RATHOD&fontSize=52&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=ENGINEERING%20%7C%20CODE%20%7C%20INNOVATION&descSize=17&descAlignY=58" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Java+%7C+Data+Structures+%26+Algorithms;AI+%7C+Backend+Development;Building+Projects+That+Solve+Real+Problems" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=B.Tech+Computer+Science+Engineering;Java+%7C+DSA+%7C+Problem+Solving;Artificial+Intelligence+%7C+Backend+Development;Turning+Ideas+Into+Real+Projects;Always+Learning.+Always+Building." />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ashmitarathod11&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 💫About me!
+## 💜 About Me
 
 ```java
 public class AshmitaRathod {
 
-    String name = "Ashmita Rajput";
-    String education = "B.Tech - Computer Science & Engineering";
+    String name = "Ashmita Rathod";
+    String degree = "B.Tech Computer Science & Engineering";
     String university = "Presidency University";
+    String year = "Third Year";
 
     String[] languages = {
         "Java", "Python", "C"
     };
 
     String[] technologies = {
-        "MySQL", "Node.js", "Git", "GitHub"
+        "MySQL", "Node.js", "React.js", "Git", "GitHub"
     };
 
     String[] interests = {
-        "Data Structures & Algorithms",
         "Artificial Intelligence",
-        "Software Development",
-        "Backend Engineering"
+        "Software Engineering",
+        "Backend Development",
+        "Data Structures & Algorithms"
     };
 
-    String currentFocus =
-        "Building strong engineering fundamentals";
-
-    String goal =
-        "Become a Software Development Engineer";
+    String ambition =
+        "Become an exceptional Software Development Engineer";
 }
 ```
 
-- 🎓 B.Tech Computer Science & Engineering student at Presidency University.
-- 💻 Actively practicing Data Structures and Algorithms using Java.
-- 🧠 Solving LeetCode problems and strengthening problem-solving skills.
-- 🤖 Exploring Artificial Intelligence, Generative AI and backend development.
-- 🚀 Building real-world projects and experimenting with emerging technologies.
-- 🎯 Preparing for software engineering internships and placement opportunities.
+🎓 Computer Science Engineering student at Presidency University.
+
+💻 Passionate about Java, Data Structures & Algorithms and software development.
+
+🧠 Actively solving coding problems and improving problem-solving abilities.
+
+🤖 Exploring Artificial Intelligence, Generative AI and modern backend technologies.
+
+🚀 Building practical projects that combine creativity and technology.
+
+🎯 Preparing for technical internships and software engineering placements.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## ⚡ My Tech Universe
 
 <div align="center">
 
-### Programming Languages
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=java,python,c&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,c&theme=dark"/>
 
-### Web & Backend Development
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express&theme=dark" />
+**Frontend Development**
 
-### Database & Developer Tools
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark"/>
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode&theme=dark" />
+<br/><br/>
 
-### AI & Cloud
+**Backend & Database**
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,aws&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mysql,mongodb&theme=dark"/>
+
+<br/><br/>
+
+**Tools & Cloud**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,aws&theme=dark"/>
 
 </div>
 
 ---
 
-## 🏆 Experience & Certifications
+## 🏆 Experience & Achievements
 
-- 🟢 NVIDIA AI Internship – AI-focused project development and learning.
-- ☁️ AWS Builder Center Workshop – Cloud technology and developer ecosystem.
-- 🤖 Oracle AI Certification – AI and emerging technology learning.
+<div align="center">
+
+| Organization | Achievement |
+|:---:|:---|
+| 🟢 NVIDIA | AI Internship |
+| ☁️ AWS | AWS Builder Center Workshop |
+| 🤖 Oracle | AI Certification |
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Project
 
 <div align="center">
 
 <a href="https://github.com/ashmitarathod11/vowpilot-ai">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ashmitarathod11&repo=vowpilot-ai&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ashmitarathod11&repo=vowpilot-ai&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF"/>
+
 </a>
 
 </div>
 
-### 💍 VowPilot AI – AI Wedding Business OS
+### 💍 VowPilot AI — AI Wedding Business OS
 
-An AI-powered wedding business management platform designed to simplify wedding business operations.
+An AI-powered business management platform designed to simplify wedding business operations.
 
-**Key Features:**
-- Business dashboard and analytics.
-- Wedding and client management.
-- Vendor management.
-- Budget tracking.
-- AI-powered assistant.
-- Backend integration using Node.js and AI technologies.
+**Key Features**
 
-**Tech Stack:** React.js, JavaScript, Node.js, Express.js, MongoDB, FastAPI, AI APIs.
+- 📊 Intelligent business dashboard and analytics.
+- 💍 Wedding management.
+- 👥 Client management.
+- 🤝 Vendor management.
+- 💰 Budget tracking.
+- 🤖 AI-powered assistant.
 
----
-
-## 🧠 Data Structures & Algorithms
-
-<div align="center">
-
-<img src="https://leetcard.jacoblin.cool/ashmitarathod11?theme=dark&font=Fira%20Code&ext=heatmap" width="90%" />
-
-</div>
-
-- Practicing interview-oriented problems on LeetCode.
-- Strong focus on Arrays, Strings, Hashing, Sliding Window, Two Pointers, Binary Search, Stacks, Queues, Trees and Binary Search Trees.
-- Implementing solutions in Java.
-- Maintaining solutions and progress on GitHub.
+**Technologies:** React.js, JavaScript, Node.js, Express.js, FastAPI, MongoDB and AI APIs.
 
 ---
 
-## 📊 GitHub Analytics
+## 🧠 My DSA Journey
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ashmitarathod11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C9A7&icon_color=6A0DAD&text_color=FFFFFF" width="49%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashmitarathod11&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C9A7&text_color=FFFFFF" width="49%" />
+<img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Platform-LeetCode-yellow?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/Focus-Problem%20Solving-purple?style=for-the-badge"/>
 
 </div>
 
+Currently focusing on:
+
+- Arrays and Strings
+- Hashing
+- Two Pointers
+- Sliding Window
+- Binary Search
+- Stack and Queue
+- Linked Lists
+- Binary Trees and BST
+- Recursion and Backtracking
+
+I believe consistency and strong fundamentals are the foundation of great engineering.
+
+---
+
+## 📊 GitHub Statistics
+
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ashmitarathod11&theme=tokyonight&hide_border=true&background=0D1117&ring=00C9A7&fire=6A0DAD&currStreakLabel=00C9A7" width="80%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ashmitarathod11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=BB86FC&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashmitarathod11&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=ashmitarathod11&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=BB86FC&currStreakLabel=00E5FF"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Graph
+## 🐍 Watch My Contributions Come Alive!
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ashmitarathod11/ashmitarathod11/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation" />
+<img src="https://raw.githubusercontent.com/ashmitarathod11/ashmitarathod11/output/github-contribution-grid-snake.svg" width="100%" alt="Ashmita's GitHub contribution snake"/>
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/ashmitarathod11">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 </div>
@@ -174,8 +207,10 @@ An AI-powered wedding business management platform designed to simplify wedding 
 
 <div align="center">
 
-### ✨ Code. Learn. Build. Repeat. ✨
+### 💫 THINK. CODE. CREATE. INNOVATE.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,50:6A0DAD,100:080808&height=120&section=footer" width="100%" />
+*Building my future, one line of code at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,35:6A0DAD,70:4B0082,100:090014&height=150&section=footer" width="100%"/>
 
 </div>
